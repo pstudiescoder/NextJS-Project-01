@@ -1,6 +1,6 @@
 import Image from 'next/image'
 
-export default function OnlyPhotos({ photo }: { photo: "" }) {
+export default function OnlyPhotos({ photo }: { photo: string }) {
   return (
     <div>
         <Image src={photo} alt= ""
